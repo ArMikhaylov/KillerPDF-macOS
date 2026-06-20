@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct KillerPDFApp: App {
+struct MVPPDFSourceApp: App {
     @StateObject private var appState = AppState()
 
     var body: some Scene {

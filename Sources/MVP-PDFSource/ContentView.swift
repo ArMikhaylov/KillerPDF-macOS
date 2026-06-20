@@ -42,7 +42,7 @@ struct ContentView: View {
                 .disabled(appState.document == nil)
             }
         }
-        .navigationTitle(appState.document != nil ? appState.fileName : "KillerPDF")
+        .navigationTitle(appState.document != nil ? appState.fileName : "MVP-PDFSource")
     }
 }
 

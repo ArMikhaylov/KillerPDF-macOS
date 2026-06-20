@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "KillerPDF",
+    name: "MVP-PDFSource",
     platforms: [.macOS(.v13)],
     targets: [
         .executableTarget(
-            name: "KillerPDF",
-            path: "Sources/KillerPDF"
+            name: "MVP-PDFSource",
+            path: "Sources/MVP-PDFSource"
         )
     ]
 )
